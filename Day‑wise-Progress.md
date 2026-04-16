@@ -1,7 +1,7 @@
 This page documents day wise progress and the topics covered:
 ## ✅ Day 1 — Data Types + sizeof + limits.h
 
-### 📘 Theory (40%)
+### 📘 Theory
 **Primitive Types**
 - char, short, int, long, long long
 - float, double, long double
@@ -17,13 +17,48 @@ This page documents day wise progress and the topics covered:
 **limits.h & float.h**
 - INT_MIN, INT_MAX, CHAR_BIT
 - FLT_MIN, FLT_MAX, DBL_DIG etc.
----
-### 💻 Coding (60%)
+
+### 💻 Coding 
 **Program:** `sizes.c`  
 **Tasks Completed**
 - Printed size of each primitive type
 - Printed min/max using limits.h & float.h
 - Created a clean table output
+
+**Git Commit**
+
+---
+## ✅ Day 2 — Memory Layout (Stack, Heap, Data, BSS, Text)
+
+### 📘 Theory 
+**Program Memory Sections**
+- **Text** → machine code, read‑only
+- **Data** → initialized globals/statics
+- **BSS** → uninitialized globals/statics
+- **Heap** → dynamic memory (malloc)
+- **Stack** → function calls, locals, return addresses
+
+**Where Variables Live**
+- Global → data/bss
+- Static → data/bss
+- Local → stack
+- malloc → heap
+- String literal → read‑only text/rodata
+
+**Stack Frame Basics**
+- Created on each function call
+- Stores: return address, parameters, local variables
+- Destroyed on return
+
+### 💻 Coding
+**Program:** `memory_layout.c`  
+**Tasks Completed**
+- Printed addresses of:
+  - global variable
+  - static variable
+  - local variable
+  - heap variable (malloc)
+  - string literal
 
 
 
