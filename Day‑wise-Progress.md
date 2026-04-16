@@ -1,3 +1,3 @@
-# This page documents day wise progress and the topics covered:
+This page documents day wise progress and the topics covered:
 
 
