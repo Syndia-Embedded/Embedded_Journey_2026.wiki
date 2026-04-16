@@ -25,8 +25,7 @@ This page documents day wise progress and the topics covered:
 - Printed min/max using limits.h & float.h
 - Created a clean table output
 
-**Git Commit**
-Click here : https://github.com/Syndia-Embedded/Embedded_Journey_2026/commit/1f23608361236a24b30f8b77ac93c90de6b12f54
+### Git Commit: https://github.com/Syndia-Embedded/Embedded_Journey_2026/commit/1f23608361236a24b30f8b77ac93c90de6b12f54
 ---
 ## ✅ Day 2 — Memory Layout (Stack, Heap, Data, BSS, Text)
 
@@ -59,6 +58,7 @@ Click here : https://github.com/Syndia-Embedded/Embedded_Journey_2026/commit/1f2
   - local variable
   - heap variable (malloc)
   - string literal
+### Git Commit : https://github.com/Syndia-Embedded/Embedded_Journey_2026/commit/fbfe1dcef13531a66b298cf9188a2ea4b68b999d
 
 
 
