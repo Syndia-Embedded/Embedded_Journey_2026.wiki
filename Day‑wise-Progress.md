@@ -26,7 +26,7 @@ This page documents day wise progress and the topics covered:
 - Created a clean table output
 
 **Git Commit**
-
+Click Here for DAY 1 --> https://github.com/Syndia-Embedded/Embedded_Journey_2026/commit/1f23608361236a24b30f8b77ac93c90de6b12f54
 ---
 ## ✅ Day 2 — Memory Layout (Stack, Heap, Data, BSS, Text)
 
